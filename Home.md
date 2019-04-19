@@ -19,6 +19,7 @@ webp, also it takes in different videos and turns them into a mp4 format, which 
       One way to install this is to just run it as `./ultimateCompressor.sh` followed by the parameters
 #### Method 2
       Linking it to your PATH variable or by just adding a sym-link to the bin folder.
+***
 
 
 ## Parameters
